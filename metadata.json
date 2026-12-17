@@ -1,0 +1,6 @@
+{
+  "name": "ABVMU BPT Guide",
+  "description": "Complete 8-semester syllabus Question & Answer study guide (Very Short, Short, Long) for Atal Bihari Vajpayee Medical University Bachelor of Physiotherapy (BPT) students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

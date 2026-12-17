@@ -1,0 +1,116 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: "Newsreader Local";
+  src: url("/fonts/newsreader.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans Local";
+  src: url("/fonts/plus_jakarta_sans.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  /* Clinical Editorial Academic Palette (Light Paper) */
+  --primary: #0E666A;
+  --on-primary: #FFFFFF;
+  --primary-container: #D5EFEF;
+  --on-primary-container: #043437;
+
+  --secondary: #C05638;
+  --on-secondary: #FFFFFF;
+  --secondary-container: #FFDFD5;
+  --on-secondary-container: #451608;
+
+  --tertiary: #9A6708;
+  --on-tertiary: #FFFFFF;
+  --tertiary-container: #FFEBC2;
+  --on-tertiary-container: #332000;
+
+  --bg: #FAF8F3;
+  --fg: #141E20;
+  --surface: #FFFFFF;
+  --surface-variant: #EDF2F1;
+  --fg-muted: #47575A;
+  --outline: #CBD6D5;
+  --outline-variant: #E2EAE9;
+
+  /* Semantic Question-Type Colors */
+  --vs-accent: #13734B;
+  --vs-bg: #DDF5E9;
+  --short-accent: #0E666A;
+  --short-bg: #D5EFEF;
+  --long-accent: #B84A2C;
+  --long-bg: #FFE1D7;
+
+  --error: #BA1A1A;
+  --font-serif: "Newsreader", "Newsreader Local", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Plus Jakarta Sans Local", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+}
+
+.dark {
+  /* Clinical Editorial Academic Palette (Dark Ink) */
+  --primary: #6CD6D9;
+  --on-primary: #003639;
+  --primary-container: #104F53;
+  --on-primary-container: #C9F2F3;
+
+  --secondary: #FFB49D;
+  --on-secondary: #5D200E;
+  --secondary-container: #7D311B;
+  --on-secondary-container: #FFDFD5;
+
+  --tertiary: #F3C363;
+  --on-tertiary: #472F00;
+  --tertiary-container: #654400;
+  --on-tertiary-container: #FFEBC2;
+
+  --bg: #0D1517;
+  --fg: #EAF1F1;
+  --surface: #152023;
+  --surface-variant: #1E2D30;
+  --fg-muted: #AABBBB;
+  --outline: #384C4F;
+  --outline-variant: #263639;
+
+  /* Semantic Question-Type Colors (Dark) */
+  --vs-accent: #6FE0AD;
+  --vs-bg: #0D3E29;
+  --short-accent: #6CD6D9;
+  --short-bg: #104F53;
+  --long-accent: #FFB099;
+  --long-bg: #642312;
+
+  --error: #FFB4AB;
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg);
+  color: var(--fg);
+  margin: 0;
+  padding: 0;
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars for chip rows */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
